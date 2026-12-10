@@ -1,0 +1,1 @@
+{ "name": "Debian 12 (Bookworm)", "image": "mcr.microsoft.com/devcontainers/base:bookworm" }
